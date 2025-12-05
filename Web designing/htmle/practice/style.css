@@ -1,0 +1,10 @@
+img {
+    margin:50px 50px 50px 50px;
+    border-radius: 50%;
+    height:120px;
+    width:120px;
+    border:2px solid ;
+    display: block;
+    margin: 0 auto;
+}
+  

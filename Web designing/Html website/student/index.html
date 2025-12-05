@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hyperlink Form Practice</title>
+  </head>
+  <body>
+    <div id="top"></div>
+    <center>
+      <h1>StudyHub Enrollment</h1>
+      <p>Practice HTML hyperlinks and forms without any CSS.</p>
+      <table border="1" cellpadding="12" cellspacing="0">
+        <tr>
+          <td><a href="#about">About</a></td>
+          <td><a href="#courses">Courses</a></td>
+          <td><a href="#register">Register</a></td>
+          <td><a href="#contact">Contact</a></td>
+        </tr>
+      </table>
+    </center>
+
+    <hr />
+
+    <h2 id="about">About StudyHub</h2>
+    <p>
+      StudyHub is a mock platform to help you practice pure HTML layouts. This page
+      only uses regular tags such as headings, tables, forms, lists, and hyperlinks.
+    </p>
+
+    <h2 id="courses">Popular Tracks</h2>
+    <ol>
+      <li>Frontend Essentials</li>
+      <li>Backend Basics</li>
+      <li>UI Wireframing</li>
+      <li>Career Mentorship</li>
+    </ol>
+
+    <h2 id="register">Quick Registration Form</h2>
+    <form action="#" method="post">
+      <table border="0" cellpadding="6">
+        <tr>
+          <td>Full Name</td>
+          <td><input type="text" name="fullname" required /></td>
+        </tr>
+        <tr>
+          <td>Email</td>
+          <td><input type="email" name="email" required /></td>
+        </tr>
+        <tr>
+          <td>Choose Track</td>
+          <td>
+            <select name="track">
+              <option>Frontend Essentials</option>
+              <option>Backend Basics</option>
+              <option>UI Wireframing</option>
+              <option>Career Mentorship</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>Preferred Session</td>
+          <td>
+            <label><input type="radio" name="session" value="morning" /> Morning</label>
+            <label><input type="radio" name="session" value="evening" /> Evening</label>
+          </td>
+        </tr>
+        <tr>
+          <td>Skills Checklist</td>
+          <td>
+            <label><input type="checkbox" name="skills" value="html" /> HTML</label>
+            <label><input type="checkbox" name="skills" value="css" /> CSS</label>
+            <label><input type="checkbox" name="skills" value="js" /> JavaScript</label>
+          </td>
+        </tr>
+        <tr>
+          <td>Message</td>
+          <td><textarea name="message" rows="4" cols="30"></textarea></td>
+        </tr>
+        <tr>
+          <td colspan="2" align="center">
+            <button type="submit">Submit Form</button>
+            <button type="reset">Reset</button>
+          </td>
+        </tr>
+      </table>
+    </form>
+
+    <h2 id="contact">Need help?</h2>
+    <p>
+      Visit our <a href="https://example.com/help" target="_blank">Help Center</a> or
+      email <a href="mailto:hello@studyhub.com">hello@studyhub.com</a>.
+    </p>
+
+    <p>
+      Jump back to <a href="#top">top of the page</a>.
+    </p>
+  </body>
+</html>
+
